@@ -6,6 +6,8 @@ English · [简体中文](./README_CN.md)
 
 ![A web page saves its lamp state with Genesis.save and restores it with Genesis.load](./images/save.svg)
 
+**[Install Genesis](./INSTALL.md)** This repository includes the complete Genesis core, which you can run on your own computer or server. Once you upload the garden lamp example below, it uses the browser SDK to save progress on your site.
+
 ## Start with a garden lamp
 
 Turn on a light and come back later to find it still glowing. You'll need a running Genesis world, an administrator who can upload projects, and a regular account to test with. This example uses one file, `index.html`. Genesis inserts the SDK before your scripts during upload.
